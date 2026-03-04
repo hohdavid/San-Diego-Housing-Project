@@ -52,7 +52,7 @@ def get_data():
                     'Beds': beds,
                     'Baths': baths,
                     'Neighborhood': neighborhood,
-                    'SqFt': sqft
+                    #'SqFt': sqft
                 })
         
         # Timer to not get banned on the server
